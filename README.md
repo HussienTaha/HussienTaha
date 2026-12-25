@@ -132,9 +132,9 @@
 
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HussienTaha&theme=tokyonight" width="250" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HussienTaha&theme=tokyonight" width="250" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HussienTaha&theme=tokyonight" width="250" height="180" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="250" height="180" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="250" height="180" />
+  <img src="./profile-summary-card-output/tokyonight/2-stats.svg" width="250" height="180" />
 </p>
 
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" role="img" aria-label="Top Languages by Repo">
+  <rect x="0.5" y="0.5" width="519" height="219" rx="10" fill="#1a1b27" stroke="#2f354d"/>
+  <text x="24" y="38" font-family="Segoe UI, Ubuntu, sans-serif" font-size="19" font-weight="600" fill="#7aa2f7">Top Languages by Repo</text>
+  <circle cx="110" cy="128" r="68" fill="none" stroke="#2f354d" stroke-width="26"/>
+  <circle cx="110" cy="128" r="68" fill="none" stroke="#f1e05a" stroke-width="26" stroke-dasharray="301.59 125.66" stroke-dashoffset="0.00" transform="rotate(-90 110 128)"/>
+  <circle cx="110" cy="128" r="68" fill="none" stroke="#3178c6" stroke-width="26" stroke-dasharray="100.53 326.73" stroke-dashoffset="-301.59" transform="rotate(-90 110 128)"/>
+  <circle cx="110" cy="128" r="68" fill="none" stroke="#e34c26" stroke-width="26" stroke-dasharray="25.13 402.12" stroke-dashoffset="-402.12" transform="rotate(-90 110 128)"/>
+  <rect x="218" y="70" width="13" height="13" rx="3" fill="#f1e05a"/>
+  <text x="240" y="82" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#c0caf5">JavaScript</text>
+  <text x="496" y="82" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#565f89">70.6%</text>
+  <rect x="218" y="100" width="13" height="13" rx="3" fill="#3178c6"/>
+  <text x="240" y="112" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#c0caf5">TypeScript</text>
+  <text x="496" y="112" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#565f89">23.5%</text>
+  <rect x="218" y="130" width="13" height="13" rx="3" fill="#e34c26"/>
+  <text x="240" y="142" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#c0caf5">HTML</text>
+  <text x="496" y="142" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#565f89">5.9%</text>
+</svg>
